@@ -5,5 +5,5 @@ Created for Educational purposes only, I SynapticASYNC the sole owner of Patchdo
 ## How do I use it? 
 Just paste the code snippet into your executor below.
 ```luau
-loadstring(game:HttpGet(https://raw.githubusercontent.com/SynapticASYNC/Patchdonis/main/Patchdonis.luau))
+loadstring(game:HttpGet("https://raw.githubusercontent.com/SynapticASYNC/Patchdonis/main/Patchdonis.luau"))
 ```
